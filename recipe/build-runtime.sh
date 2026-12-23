@@ -9,7 +9,7 @@ else
     DOTNET_ROOT="${PREFIX}/lib/dotnet"
 fi
 
-# The muxer and activation scripts are in dotnet-host (built on main). host/
+# The muxer and activation scripts are in dotnet-host (build-host.sh). host/
 # holds only host/fxr/<ver>/, which is version-named and so stays here: each
 # major ships its own hostfxr and the muxer picks the newest present.
 mkdir -p "${DOTNET_ROOT}/shared"
