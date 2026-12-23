@@ -15,10 +15,41 @@ Summary: .NET Core is a free and open-source managed computer software
 framework for the Windows, Linux, and macOS operating systems.
 
 
+About dotnet-aspnetcore-11
+--------------------------
+
+Home: https://github.com/dotnet/aspnetcore
+
+Package license: MIT
+
+Summary: .NET Core is a free and open-source managed computer software
+framework for the Windows, Linux, and macOS operating systems.
+
+
 About dotnet-aspnetcore
 -----------------------
 
-Home: https://github.com/dotnet/aspnetcore
+Home: https://github.com/dotnet/core
+
+Package license: MIT
+
+Summary: Metapackage selecting the current .NET line; installs dotnet-aspnetcore-11.
+
+About dotnet-host
+-----------------
+
+Home: https://github.com/dotnet/runtime
+
+Package license: MIT
+
+Summary: .NET Core is a free and open-source managed computer software
+framework for the Windows, Linux, and macOS operating systems.
+
+
+About dotnet-runtime-11
+-----------------------
+
+Home: https://github.com/dotnet/runtime
 
 Package license: MIT
 
@@ -29,7 +60,16 @@ framework for the Windows, Linux, and macOS operating systems.
 About dotnet-runtime
 --------------------
 
-Home: https://github.com/dotnet/runtime
+Home: https://github.com/dotnet/core
+
+Package license: MIT
+
+Summary: Metapackage selecting the current .NET line; installs dotnet-runtime-11.
+
+About dotnet-sdk-11
+-------------------
+
+Home: https://github.com/dotnet/sdk
 
 Package license: MIT
 
@@ -40,22 +80,29 @@ framework for the Windows, Linux, and macOS operating systems.
 About dotnet-sdk
 ----------------
 
-Home: https://github.com/dotnet/sdk
+Home: https://github.com/dotnet/core
 
 Package license: MIT
 
-Summary: .NET Core is a free and open-source managed computer software
-framework for the Windows, Linux, and macOS operating systems.
+Summary: Metapackage selecting the current .NET line; installs dotnet-sdk-11.
 
-
-About dotnet-desktop
---------------------
+About dotnet-desktop-11
+-----------------------
 
 Home: https://github.com/dotnet/desktop
 
 Package license: MIT
 
 Summary: .NET Core is a free and open-source managed computer software framework for the Windows, Linux, and macOS operating systems.
+
+About dotnet-desktop
+--------------------
+
+Home: https://github.com/dotnet/core
+
+Package license: MIT
+
+Summary: Metapackage selecting the current .NET line; installs dotnet-desktop-11.
 
 Current build status
 ====================
@@ -103,9 +150,14 @@ Current release info
 | --- | --- | --- | --- |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet-green.svg)](https://anaconda.org/conda-forge/dotnet) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet.svg)](https://anaconda.org/conda-forge/dotnet) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet.svg)](https://anaconda.org/conda-forge/dotnet) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet.svg)](https://anaconda.org/conda-forge/dotnet) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--aspnetcore-green.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-aspnetcore.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-aspnetcore.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-aspnetcore.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--aspnetcore--11-green.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore-11) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-aspnetcore-11.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore-11) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-aspnetcore-11.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore-11) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-aspnetcore-11.svg)](https://anaconda.org/conda-forge/dotnet-aspnetcore-11) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--desktop-green.svg)](https://anaconda.org/conda-forge/dotnet-desktop) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-desktop.svg)](https://anaconda.org/conda-forge/dotnet-desktop) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-desktop.svg)](https://anaconda.org/conda-forge/dotnet-desktop) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-desktop.svg)](https://anaconda.org/conda-forge/dotnet-desktop) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--desktop--11-green.svg)](https://anaconda.org/conda-forge/dotnet-desktop-11) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-desktop-11.svg)](https://anaconda.org/conda-forge/dotnet-desktop-11) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-desktop-11.svg)](https://anaconda.org/conda-forge/dotnet-desktop-11) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-desktop-11.svg)](https://anaconda.org/conda-forge/dotnet-desktop-11) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--host-green.svg)](https://anaconda.org/conda-forge/dotnet-host) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-host.svg)](https://anaconda.org/conda-forge/dotnet-host) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-host.svg)](https://anaconda.org/conda-forge/dotnet-host) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-host.svg)](https://anaconda.org/conda-forge/dotnet-host) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--runtime-green.svg)](https://anaconda.org/conda-forge/dotnet-runtime) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-runtime.svg)](https://anaconda.org/conda-forge/dotnet-runtime) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-runtime.svg)](https://anaconda.org/conda-forge/dotnet-runtime) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-runtime.svg)](https://anaconda.org/conda-forge/dotnet-runtime) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--runtime--11-green.svg)](https://anaconda.org/conda-forge/dotnet-runtime-11) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-runtime-11.svg)](https://anaconda.org/conda-forge/dotnet-runtime-11) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-runtime-11.svg)](https://anaconda.org/conda-forge/dotnet-runtime-11) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-runtime-11.svg)](https://anaconda.org/conda-forge/dotnet-runtime-11) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--sdk-green.svg)](https://anaconda.org/conda-forge/dotnet-sdk) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-sdk.svg)](https://anaconda.org/conda-forge/dotnet-sdk) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-sdk.svg)](https://anaconda.org/conda-forge/dotnet-sdk) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-sdk.svg)](https://anaconda.org/conda-forge/dotnet-sdk) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-dotnet--sdk--11-green.svg)](https://anaconda.org/conda-forge/dotnet-sdk-11) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/dotnet-sdk-11.svg)](https://anaconda.org/conda-forge/dotnet-sdk-11) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/dotnet-sdk-11.svg)](https://anaconda.org/conda-forge/dotnet-sdk-11) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/dotnet-sdk-11.svg)](https://anaconda.org/conda-forge/dotnet-sdk-11) |
 
 Installing dotnet
 =================
@@ -124,7 +176,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
+conda install dotnet dotnet-aspnetcore dotnet-aspnetcore-11 dotnet-desktop dotnet-desktop-11 dotnet-host dotnet-runtime dotnet-runtime-11 dotnet-sdk dotnet-sdk-11
 ```
 
 </details>
@@ -133,7 +185,7 @@ conda install dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
 <summary>With mamba</summary>
 
 ```
-mamba install dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
+mamba install dotnet dotnet-aspnetcore dotnet-aspnetcore-11 dotnet-desktop dotnet-desktop-11 dotnet-host dotnet-runtime dotnet-runtime-11 dotnet-sdk dotnet-sdk-11
 ```
 
 </details>
@@ -143,9 +195,9 @@ mamba install dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
 
 ```
 # for adding to your local project
-pixi add dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
+pixi add dotnet dotnet-aspnetcore dotnet-aspnetcore-11 dotnet-desktop dotnet-desktop-11 dotnet-host dotnet-runtime dotnet-runtime-11 dotnet-sdk dotnet-sdk-11
 # for installing globally
-pixi global install dotnet dotnet-aspnetcore dotnet-desktop dotnet-runtime dotnet-sdk
+pixi global install dotnet dotnet-aspnetcore dotnet-aspnetcore-11 dotnet-desktop dotnet-desktop-11 dotnet-host dotnet-runtime dotnet-runtime-11 dotnet-sdk dotnet-sdk-11
 ```
 
 </details>
