@@ -102,8 +102,9 @@ outputs:
         - {{ stdlib('c') }}  # [unix]
         - m2-base  # [win]
       run:
-        # >= rather than an exact pin: a newer muxer launches older runtimes,
-        # and dotnet-host is built only from the newest line (main).
+        # >= rather than an exact pin: every line builds dotnet-host, and with
+        # several majors installed the solver picks the newest host, whose
+        # muxer also launches the older runtimes.
         - dotnet-host >={{ major }}
         - icu  # [unix]
         # <4 is required, not cosmetic. openssl 4.x ships only libssl.so.4 /
